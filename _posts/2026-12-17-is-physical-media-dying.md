@@ -1,0 +1,20 @@
+---
+title: Is Physical Media Dying?
+author: Angelina Grimaldi
+categories: Essays
+image: /assets/images/posts/physical-media.jpg
+date: 2026-12-16
+jumbotron: false
+featured: false
+---
+**It’s no question that the subject of whether the digital age has taken over entertainment has become a concern across all generations. Just about every aspect of older media has been replaced. Books turned into audio books. Blockbusters, theaters, buying or renting out DVDs, CDs, anything you can think of that held music or movies rebranded into streaming platforms. Game cartridges you can now buy online, polaroids are now stored in your hard drive, and so on. While society recognized the major convenience and efficiency modernized media has, this left us with a new question: is physical media obsolete? Well, not necessarily. Digital media has its faults and that will shortly be addressed. But, there are many factors for what can make physical media have trouble keeping up with their replicants.** 
+
+**Relevancy drives social trends. Once mp3 players and VHS tapes have the spotlight, a new trendsetter always comes along and has a new improvement of the last product. As time goes by, the older product that was once a one-of-a-kind is no longer relevant; it’s replaceable. “When it comes to the way we consume media, it is mostly over the internet, and mostly through streaming… digital media makes it feel like the world is in your backyard,” said Creative Writing teacher, Mr. Blair.** 
+
+**The second factor is the quality of older products. They tend to be more fragile and easier to break or age faster, especially considering the materials that were used to make them at that time. Mr. Blair also says, “Physical media like cassette tapes, VHS tapes, they’re going to wither. They only last around 25-35 years, and they literally break. People want to save their stuff, their memories, so they’ll go straight from physical to digital so they don’t lose that information.” Nowadays, different, stronger materials are used to ensure a longer lifespan. How much storage something holds, such as a CD holding less than a GB, a phone can hold more of.** 
+
+**Lastly, convenience. They may not be as easy to use, or if it’s big like a record player, it can take too much space, so it’s easier to store online without having to worry about getting it lost or damaged. Digital media is generally more convenient, but not always. How many times have we run into internet connection problems? How about getting annoyed when files would unexpectedly get lost, deleted, or corrupt?** 
+
+**It can be dire if we end up overrelying on technology and digital storage as our main form of storing important information and data. Any device that’s connected to the internet cannot function without a good connection, and of course, that can lead to many problems if we need it for an emergency. There is also the possibility of a device spontaneously deciding not to work when you need it most. “Sometimes media can be less accessible for people who don’t have internet… but, in some forms, it’s faster to have it online, especially for long distance communication. Maybe it’s also switched to being digital to become more monetized," says senior Noelle Lee. In addition, digital purchases don't guarantee we own them due to licensing expiration issues and such. It can also be fairly expensive to have to pay a monthly subscription on streaming services just to watch your favorite shows, or have it be blocked by inconvenient ad placements. If this were to be kept up, people will eventually get tired of it and want to go back to physical media.**
+
+**While digital media is now a necessary part of life and evolution of society, the preservation of physical media is just as important for storing memories, and can sometimes be more permanent lasting. When you go home and see an old book, CD, or camera, maybe think twice before throwing it away.**
