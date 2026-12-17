@@ -3,7 +3,7 @@ title: "End of Semester: How Grinchy is CSArts?"
 author: Jessica Pang
 categories: Student-Life
 image: /assets/images/posts/Grinchy CSArts.png
-date: 2026-12-16
+date: 2026-12-17
 jumbotron: false
 featured: false
 ---
